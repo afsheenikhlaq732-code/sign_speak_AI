@@ -1,0 +1,6 @@
+streamlit
+pillow
+gTTS
+pytesseract
+SpeechRecognition
+openai
